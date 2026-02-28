@@ -1,0 +1,12 @@
+pandas>=2.0.0
+geopandas
+xgboost
+lightgbm
+scikit-learn
+python-dotenv
+requests
+folium
+matplotlib
+seaborn
+shap
+Flask

@@ -16,3 +16,5 @@ logs/
 .ipynb_checkpoints/
 *.tmp
 *.bak
+.tmp/
+.superpowers/
